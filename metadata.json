@@ -1,0 +1,6 @@
+{
+  "name": "ModelFoundry",
+  "description": "Autonomous multi-agent AI production factory to plan, curate datasets, orchestrate dual 400GB federated cloud storage, and build LLM, image, audio, and video AI models from zero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
